@@ -1,6 +1,6 @@
-AUTHOR = 'Raja CSP Raman'
-SITENAME = 'RajaCSP'
-SITETITLE = 'RajaCSP'
+AUTHOR = 'Kact Labs'
+SITENAME = 'Kact Labs'
+SITETITLE = 'Kactii'
 SITEURL = ""
 PATH = "content"
 TIMEZONE = 'America/Moncton'
@@ -21,7 +21,7 @@ DISABLE_URL_HASH = True
 
 # Copyright
 COPYRIGHT_YEAR = 2026
-COPYRIGHT_NAME = 'Raja CSP Raman'
+COPYRIGHT_NAME = 'Kact Labs'
 
 # Dark mode support
 THEME_COLOR_AUTO_DETECT_BROWSER_PREFERENCE = True
