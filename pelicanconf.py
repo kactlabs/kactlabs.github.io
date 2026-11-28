@@ -57,7 +57,7 @@ SOCIAL = (
     ("github", "https://github.com/rajacsp"),
     ("linkedin", "https://www.linkedin.com/in/raja-csp-raman/"),
     ("substack", "https://articlevil.substack.com/"),
-    ("python", "https://rajacsp.github.io/mlnotes/"),
+    ("python", "https://kactlabs.github.io/"),
 )
 
 DEFAULT_PAGINATION = 10
