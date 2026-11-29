@@ -11,7 +11,7 @@ THEME = 'theme-james'
 # theme-james settings (ignored by the default theme)
 SITE_TAGLINE = 'GenAI, SpaceAI, RoboAI'
 SITE_DESCRIPTION = 'We deep dive in on GenAI, SpaceAI and RoboAI'
-BRAND_MARK = 'RC'
+BRAND_MARK = 'K'
 if THEME == 'theme-james':
     DIRECT_TEMPLATES = ['index', 'categories', 'tags', 'archives', 'search']
     THEME_STATIC_DIR = 'theme'
