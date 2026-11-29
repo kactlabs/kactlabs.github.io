@@ -9,8 +9,8 @@ DEFAULT_LANG = 'en'
 THEME = 'theme-james'
 
 # theme-james settings (ignored by the default theme)
-SITE_TAGLINE = 'GenAI, LLMs & Python notes'
-SITE_DESCRIPTION = 'Notes on GenAI, LLMs, machine learning, Python, and tech education.'
+SITE_TAGLINE = 'GenAI, SpaceAI, RoboAI'
+SITE_DESCRIPTION = 'We deep dive in on GenAI, SpaceAI and RoboAI'
 BRAND_MARK = 'RC'
 if THEME == 'theme-james':
     DIRECT_TEMPLATES = ['index', 'categories', 'tags', 'archives', 'search']
@@ -54,8 +54,8 @@ MENUITEMS = (
 
 # Social widget
 SOCIAL = (
-    ("github", "https://github.com/rajacsp"),
-    ("linkedin", "https://www.linkedin.com/in/raja-csp-raman/"),
+    ("github", "https://github.com/kactlabs"),
+    ("linkedin", "http://linkedin.com/company/kactii"),
     ("substack", "https://articlevil.substack.com/"),
     ("python", "https://kactlabs.github.io/"),
 )
