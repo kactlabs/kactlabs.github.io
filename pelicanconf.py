@@ -9,7 +9,7 @@ DEFAULT_LANG = 'en'
 THEME = 'theme-james'
 
 # theme-james settings (ignored by the default theme)
-SITE_TAGLINE = 'GenAI, SpaceAI, RoboAI'
+SITE_TAGLINE = 'GenAI - SpaceAI - RoboAI'
 SITE_DESCRIPTION = 'We deep dive in on GenAI, SpaceAI and RoboAI'
 BRAND_MARK = 'K'
 if THEME == 'theme-james':
