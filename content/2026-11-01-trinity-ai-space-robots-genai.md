@@ -1,5 +1,5 @@
 Title: Trinity AI: Where Space, Robots and GenAI Meet
-Date: 2026-11-29
+Date: 2026-11-01
 Category: Investors
 Tags: Kactii, Space AI, RoboAI, GenAI, Edge AI, Agentic AI, Investment
 Slug: trinity-ai-space-robots-genai
