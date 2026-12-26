@@ -130,6 +130,14 @@ Many students have good ideas that never leave a notebook. What they often lack 
 
 This is what we want Kactii Academy to be. Our mission is E4E, Education 4 Everyone, and our focus is on GenAI, DeepTech, SpaceTech and Robotics. Kacto touches several of those at once, and it began with one student and one task.
 
+![Kacto new tab page with a search box and a grid of AI news cards](image/2026-12-26-how-we-helped-15-year-old-indian-girl-to-invent-a-new-browser/1798295952922-opt.jpg)
+
+*The Kacto new tab page. A single search box sits on top, powered by Brave Search, with a grid of AI news cards below it.*
+
+![Kacto AI side panel summarizing a news article next to the web page](image/2026-12-26-how-we-helped-15-year-old-indian-girl-to-invent-a-new-browser/1798296003474-opt.jpg)
+
+*The Kacto AI side panel next to an open article. It summarizes the page, then answers a follow-up request for a better title, and the model is chosen at the bottom of the panel.*
+
 ## Your Turn
 
 If you are a student reading this, try the same task this weekend. Pick a tool you use every day. Ask who it does not serve well. Then write down what you would change.
