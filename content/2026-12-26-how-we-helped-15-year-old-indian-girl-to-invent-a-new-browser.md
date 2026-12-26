@@ -147,7 +147,7 @@ You do not need a perfect plan, a big team or permission. Dhriti started with a 
 Congratulations, Dhriti. We are proud to have helped, and we are excited to see what you invent next.
 
 Connect with Dhriti on LinkedIn:
-https://www.linkedin.com/in/dhriti-attavar/
+[https://www.linkedin.com/in/dhriti-attavar/](https://www.linkedin.com/in/dhriti-attavar/)
 
 Learn more about our classes:
-https://academy.kactii.com
+[https://academy.kactii.com](https://academy.kactii.com)
