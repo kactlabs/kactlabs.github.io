@@ -41,6 +41,8 @@ pelicanconf.py    # Development config
 publishconf.py    # Production config
 ```
 
-
 ## Screenshots
-![1775872959937](image/README/1775872959937.png)# kactlabs.github.io
+
+![1798395920758](image/README/1798395920758.png)
+
+# kactlabs.github.io
