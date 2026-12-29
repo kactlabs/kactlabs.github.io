@@ -3,7 +3,7 @@ Date: 2026-12-26
 Category: SpaceAI
 Tags: Kactii, Kacto, SpaceAI, SpaceTech, Browser, Student Innovation, Kactii Academy
 Slug: how-we-helped-15-year-old-indian-girl-to-invent-a-new-browser
-Status: Published
+Status: Draft
 Cover: image/2026-12-26-how-we-helped-15-year-old-indian-girl-to-invent-a-new-browser/1798295401614-opt.jpg
 
 ![1798295401614](image/2026-12-26-how-we-helped-15-year-old-indian-girl-to-invent-a-new-browser/1798295401614-opt.jpg)
