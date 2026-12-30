@@ -186,10 +186,8 @@ Saying no will not affect your place in the Kactii Community.
 
 ## How to Participate
 
-If you contributed 5 hours on our previous tasks and you want to be part of the pilot, just respond to the group message with this emoji: ✌️
+If you are in the Kactii Community WhatsApp group, talk to our admins in the group and share your interest.
 
-That is all you need to do for now. We will contact you with the hourly rate, the setup steps, and the start date.
+If you are an outsider and want to try this opportunity, just email your interest to info@kactii.com
 
-Thank you for the hours you have already given to this community. Codetrom starts with you, and your feedback will shape what it becomes.
-
-Team Kactii
+We will get back to you.
