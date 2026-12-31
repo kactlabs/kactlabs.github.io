@@ -4,8 +4,9 @@ Category: Learning
 Tags: Learning, Expertise, Skills, AgenticAI, Career
 Slug: 10-steps-to-be-an-expert-on-anything
 Status: published
+Cover: image/2026-12-31-10-steps-to-be-an-expert-on-anything/1798686109241-opt.jpg
 
-![1798686109241](image/2026-12-31-10-steps-to-be-an-expert-on-anything/1798686109241.png)
+![1798686109241](image/2026-12-31-10-steps-to-be-an-expert-on-anything/1798686109241-opt.jpg)
 
 Can you become an expert on anything? For most skills, yes, if you know what the path looks like and are willing to put in the hours.
 
