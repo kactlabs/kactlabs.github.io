@@ -14,7 +14,9 @@ At Kactii, we decided to build our own. It is called Eleven, and in short we cal
 
 El is a Claude-like desktop app: a clean chat window where you ask a question and get an answer. It is an in-house Kactii product, made for countries like India, across South Asia, South East Asia and the Middle East. You can type to it or talk to it, and you can choose a theme that matches what you are trying to do.
 
-[Watch the demo here: Eleven Demo](https://youtu.be/0L16g0mufgk)
+<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;">
+<iframe src="https://www.youtube.com/embed/0L16g0mufgk" title="Eleven (El) demo" style="position:absolute;top:0;left:0;width:100%;height:100%;" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
 
 ## What Is Eleven?
 
